@@ -1,0 +1,487 @@
+grupo,instancia,f1_estrela,metodo,minimo,media,k
+Pequenas: 21 instâncias,Ins1,30041,Neural,1864225,1864225,10
+Pequenas: 21 instâncias,Ins1,30041,Neural + ILS,1864225,1864225,10
+Pequenas: 21 instâncias,Ins1,30041,Guloso + ILS,1864225,1864225,10
+Pequenas: 21 instâncias,Ins2,8717,Neural,2016370,2016692,10
+Pequenas: 21 instâncias,Ins2,8717,Neural + ILS,2016370,2016370,10
+Pequenas: 21 instâncias,Ins2,8717,Guloso + ILS,2016370,2016370,10
+Pequenas: 21 instâncias,Ins3,3793,Neural,2075055,2075066,10
+Pequenas: 21 instâncias,Ins3,3793,Neural + ILS,2075055,2075055,10
+Pequenas: 21 instâncias,Ins3,3793,Guloso + ILS,2075055,2075055,10
+Pequenas: 21 instâncias,Ins5,29699,Neural,2117085,2117085,10
+Pequenas: 21 instâncias,Ins5,29699,Neural + ILS,2117085,2117085,10
+Pequenas: 21 instâncias,Ins5,29699,Guloso + ILS,2117085,2117085,10
+Pequenas: 21 instâncias,Ins6,9603,Neural,2165910,2165991,10
+Pequenas: 21 instâncias,Ins6,9603,Neural + ILS,2165910,2165910,10
+Pequenas: 21 instâncias,Ins6,9603,Guloso + ILS,2165910,2165910,10
+Pequenas: 21 instâncias,Ins7,2571,Neural,2246100,2246136,10
+Pequenas: 21 instâncias,Ins7,2571,Neural + ILS,2246100,2246100,10
+Pequenas: 21 instâncias,Ins7,2571,Guloso + ILS,2246100,2246100,10
+Pequenas: 21 instâncias,Ins8,13531,Neural,2035595,2035595,10
+Pequenas: 21 instâncias,Ins8,13531,Neural + ILS,2035595,2035595,10
+Pequenas: 21 instâncias,Ins8,13531,Guloso + ILS,2035595,2035595,10
+Pequenas: 21 instâncias,Ins9,23400,Neural,2179445,2179445,10
+Pequenas: 21 instâncias,Ins9,23400,Neural + ILS,2179445,2179445,10
+Pequenas: 21 instâncias,Ins9,23400,Guloso + ILS,2179445,2179445,10
+Pequenas: 21 instâncias,Ins10,16190,Neural,1826595,1826735,10
+Pequenas: 21 instâncias,Ins10,16190,Neural + ILS,1826595,1826595,10
+Pequenas: 21 instâncias,Ins10,16190,Guloso + ILS,1826595,1826595,10
+Pequenas: 21 instâncias,Ins13,49122,Neural,1655950,1655956,10
+Pequenas: 21 instâncias,Ins13,49122,Neural + ILS,1655950,1655950,10
+Pequenas: 21 instâncias,Ins13,49122,Guloso + ILS,1655950,1655950,10
+Pequenas: 21 instâncias,Ins15,10273,Neural,1885865,1885865,9
+Pequenas: 21 instâncias,Ins15,10273,Neural + ILS,1885865,1885865,10
+Pequenas: 21 instâncias,Ins15,10273,Guloso + ILS,1885865,1885865,10
+Pequenas: 21 instâncias,Ins16,41728,Neural,1801920,1801920,10
+Pequenas: 21 instâncias,Ins16,41728,Neural + ILS,1801920,1801920,10
+Pequenas: 21 instâncias,Ins16,41728,Guloso + ILS,1801920,1801920,10
+Pequenas: 21 instâncias,Ins17,0,Neural,2538945,2539443,10
+Pequenas: 21 instâncias,Ins17,0,Neural + ILS,2538900,2538900,10
+Pequenas: 21 instâncias,Ins17,0,Guloso + ILS,2538900,2538900,10
+Pequenas: 21 instâncias,Ins18,26776,Neural,1988935,1988979,10
+Pequenas: 21 instâncias,Ins18,26776,Neural + ILS,1988935,1988935,10
+Pequenas: 21 instâncias,Ins18,26776,Guloso + ILS,1988935,1988935,10
+Pequenas: 21 instâncias,Ins19,54636,Neural,1756960,1756988,10
+Pequenas: 21 instâncias,Ins19,54636,Neural + ILS,1756960,1756960,10
+Pequenas: 21 instâncias,Ins19,54636,Guloso + ILS,1756960,1756960,10
+Pequenas: 21 instâncias,Ins20,44366,Neural,1875925,1876408,10
+Pequenas: 21 instâncias,Ins20,44366,Neural + ILS,1875925,1875925,10
+Pequenas: 21 instâncias,Ins20,44366,Guloso + ILS,1875925,1875925,10
+Pequenas: 21 instâncias,Ins21,66116,Neural,1772415,1772420,10
+Pequenas: 21 instâncias,Ins21,66116,Neural + ILS,1772415,1772415,10
+Pequenas: 21 instâncias,Ins21,66116,Guloso + ILS,1772415,1772415,10
+Pequenas: 21 instâncias,Ins22,58005,Neural,2025430,2025430,10
+Pequenas: 21 instâncias,Ins22,58005,Neural + ILS,2025430,2025430,10
+Pequenas: 21 instâncias,Ins22,58005,Guloso + ILS,2025430,2025430,10
+Pequenas: 21 instâncias,Ins24,79488,Neural,1622950,1622960,10
+Pequenas: 21 instâncias,Ins24,79488,Neural + ILS,1622950,1622950,10
+Pequenas: 21 instâncias,Ins24,79488,Guloso + ILS,1622950,1622950,10
+Pequenas: 21 instâncias,Ins25,107389,Neural,1820005,1820005,10
+Pequenas: 21 instâncias,Ins25,107389,Neural + ILS,1820005,1820005,10
+Pequenas: 21 instâncias,Ins25,107389,Guloso + ILS,1820005,1820005,10
+Pequenas: 21 instâncias,Ins26,43318,Neural,2057060,2057060,3
+Pequenas: 21 instâncias,Ins26,43318,Neural + ILS,2057060,2057060,10
+Pequenas: 21 instâncias,Ins26,43318,Guloso + ILS,2057060,2057060,10
+Médias: 24 instâncias,Ins31,18341,Neural,9077210,9078567,10
+Médias: 24 instâncias,Ins31,18341,Neural + ILS,9073210,9073598,10
+Médias: 24 instâncias,Ins31,18341,Guloso + ILS,9073410,9073615,10
+Médias: 24 instâncias,Ins33,6098,Neural,10432540,10435014,10
+Médias: 24 instâncias,Ins33,6098,Neural + ILS,10427885,10428581,10
+Médias: 24 instâncias,Ins33,6098,Guloso + ILS,10427890,10428622,10
+Médias: 24 instâncias,Ins34,7433,Neural,10627355,10629362,10
+Médias: 24 instâncias,Ins34,7433,Neural + ILS,10622360,10625258,10
+Médias: 24 instâncias,Ins34,7433,Guloso + ILS,10622765,10625631,10
+Médias: 24 instâncias,Ins35,15327,Neural,10242125,10242638,3
+Médias: 24 instâncias,Ins35,15327,Neural + ILS,10241090,10241694,10
+Médias: 24 instâncias,Ins35,15327,Guloso + ILS,10241020,10241390,10
+Médias: 24 instâncias,Ins37,15550,Neural,9194275,9197582,10
+Médias: 24 instâncias,Ins37,15550,Neural + ILS,9192010,9192370,10
+Médias: 24 instâncias,Ins37,15550,Guloso + ILS,9191990,9192142,10
+Médias: 24 instâncias,Ins38,23551,Neural,9581550,9584806,7
+Médias: 24 instâncias,Ins38,23551,Neural + ILS,9577405,9578290,10
+Médias: 24 instâncias,Ins38,23551,Guloso + ILS,9577290,9578302,10
+Médias: 24 instâncias,Ins39,15057,Neural,9603380,10323161,10
+Médias: 24 instâncias,Ins39,15057,Neural + ILS,9595695,9596304,10
+Médias: 24 instâncias,Ins39,15057,Guloso + ILS,9595655,9596686,10
+Médias: 24 instâncias,Ins40,12432,Neural,9963665,9966514,10
+Médias: 24 instâncias,Ins40,12432,Neural + ILS,9963295,9963624,10
+Médias: 24 instâncias,Ins40,12432,Guloso + ILS,9963230,9963628,10
+Médias: 24 instâncias,Ins42,12759,Neural,10218305,10219980,10
+Médias: 24 instâncias,Ins42,12759,Neural + ILS,10214705,10216442,10
+Médias: 24 instâncias,Ins42,12759,Guloso + ILS,10214615,10217104,10
+Médias: 24 instâncias,Ins43,11198,Neural,10611180,10612218,10
+Médias: 24 instâncias,Ins43,11198,Neural + ILS,10608030,10608654,10
+Médias: 24 instâncias,Ins43,11198,Guloso + ILS,10608105,10608736,10
+Médias: 24 instâncias,Ins44,23568,Neural,9477740,9478439,10
+Médias: 24 instâncias,Ins44,23568,Neural + ILS,9471305,9475172,10
+Médias: 24 instâncias,Ins44,23568,Guloso + ILS,9470775,9473590,10
+Médias: 24 instâncias,Ins45,16243,Neural,10311670,10314636,8
+Médias: 24 instâncias,Ins45,16243,Neural + ILS,10311040,10313528,10
+Médias: 24 instâncias,Ins45,16243,Guloso + ILS,10310685,10313115,10
+Médias: 24 instâncias,Ins46,17718,Neural,9412835,9413971,10
+Médias: 24 instâncias,Ins46,17718,Neural + ILS,9408220,9408620,10
+Médias: 24 instâncias,Ins46,17718,Guloso + ILS,9408110,9408649,10
+Médias: 24 instâncias,Ins47,6892,Neural,10189400,10190931,10
+Médias: 24 instâncias,Ins47,6892,Neural + ILS,10187310,10187604,10
+Médias: 24 instâncias,Ins47,6892,Guloso + ILS,10187055,10187424,10
+Médias: 24 instâncias,Ins48,16870,Neural,10228235,10229944,10
+Médias: 24 instâncias,Ins48,16870,Neural + ILS,10222980,10223197,10
+Médias: 24 instâncias,Ins48,16870,Guloso + ILS,10222975,10223508,10
+Médias: 24 instâncias,Ins49,18129,Neural,9504600,9506729,10
+Médias: 24 instâncias,Ins49,18129,Neural + ILS,9498515,9499380,10
+Médias: 24 instâncias,Ins49,18129,Guloso + ILS,9498605,9499124,10
+Médias: 24 instâncias,Ins50,2426,Neural,11287615,11289638,10
+Médias: 24 instâncias,Ins50,2426,Neural + ILS,11282720,11284377,10
+Médias: 24 instâncias,Ins50,2426,Guloso + ILS,11283030,11284728,10
+Médias: 24 instâncias,Ins51,25682,Neural,9367030,9369137,7
+Médias: 24 instâncias,Ins51,25682,Neural + ILS,9361935,9364318,10
+Médias: 24 instâncias,Ins51,25682,Guloso + ILS,9362260,9364195,10
+Médias: 24 instâncias,Ins52,18125,Neural,9840495,9840495,1
+Médias: 24 instâncias,Ins52,18125,Neural + ILS,9833840,9834970,10
+Médias: 24 instâncias,Ins52,18125,Guloso + ILS,9833000,9834504,10
+Médias: 24 instâncias,Ins53,9756,Neural,10480005,10481716,10
+Médias: 24 instâncias,Ins53,9756,Neural + ILS,10476290,10476674,10
+Médias: 24 instâncias,Ins53,9756,Guloso + ILS,10476420,10476662,10
+Médias: 24 instâncias,Ins55,38893,Neural,9081975,9083417,6
+Médias: 24 instâncias,Ins55,38893,Neural + ILS,9076675,9078312,10
+Médias: 24 instâncias,Ins55,38893,Guloso + ILS,9077785,9078716,10
+Médias: 24 instâncias,Ins56,20732,Neural,10457380,10461726,10
+Médias: 24 instâncias,Ins56,20732,Neural + ILS,10455045,10455716,10
+Médias: 24 instâncias,Ins56,20732,Guloso + ILS,10454945,10455636,10
+Médias: 24 instâncias,Ins58,30741,Neural,9579030,9580865,10
+Médias: 24 instâncias,Ins58,30741,Neural + ILS,9576070,9577196,10
+Médias: 24 instâncias,Ins58,30741,Guloso + ILS,9576260,9577378,10
+Médias: 24 instâncias,Ins60,25373,Neural,9902570,9905516,10
+Médias: 24 instâncias,Ins60,25373,Neural + ILS,9898570,9901283,10
+Médias: 24 instâncias,Ins60,25373,Guloso + ILS,9900565,9901668,10
+Grandes: 22 instâncias,Ins61,10174,Neural,18630745,18632069,5
+Grandes: 22 instâncias,Ins61,10174,Neural + ILS,18626130,18627351,10
+Grandes: 22 instâncias,Ins61,10174,Guloso + ILS,18625655,18627008,10
+Grandes: 22 instâncias,Ins62,2327,Neural,20749830,20783874,10
+Grandes: 22 instâncias,Ins62,2327,Neural + ILS,20743240,20744918,10
+Grandes: 22 instâncias,Ins62,2327,Guloso + ILS,20742065,20744842,10
+Grandes: 22 instâncias,Ins63,10963,Neural,19777215,19779638,10
+Grandes: 22 instâncias,Ins63,10963,Neural + ILS,19767470,19770363,10
+Grandes: 22 instâncias,Ins63,10963,Guloso + ILS,19769315,19770220,10
+Grandes: 22 instâncias,Ins64,16487,Neural,18789985,18792632,10
+Grandes: 22 instâncias,Ins64,16487,Neural + ILS,18784340,18785058,10
+Grandes: 22 instâncias,Ins64,16487,Guloso + ILS,18784050,18785159,10
+Grandes: 22 instâncias,Ins65,3075,Neural,19749550,19752692,10
+Grandes: 22 instâncias,Ins65,3075,Neural + ILS,19743340,19744600,10
+Grandes: 22 instâncias,Ins65,3075,Guloso + ILS,19742395,19744118,10
+Grandes: 22 instâncias,Ins66,7383,Neural,19486840,19489884,10
+Grandes: 22 instâncias,Ins66,7383,Neural + ILS,19479995,19481544,10
+Grandes: 22 instâncias,Ins66,7383,Guloso + ILS,19479880,19481281,10
+Grandes: 22 instâncias,Ins67,10548,Neural,19672520,19673599,10
+Grandes: 22 instâncias,Ins67,10548,Neural + ILS,19664445,19666106,10
+Grandes: 22 instâncias,Ins67,10548,Guloso + ILS,19664085,19665487,10
+Grandes: 22 instâncias,Ins68,11464,Neural,19488870,19490560,10
+Grandes: 22 instâncias,Ins68,11464,Neural + ILS,19479735,19481114,10
+Grandes: 22 instâncias,Ins68,11464,Guloso + ILS,19479440,19480830,10
+Grandes: 22 instâncias,Ins69,5427,Neural,20595520,20596446,10
+Grandes: 22 instâncias,Ins69,5427,Neural + ILS,20580990,20584830,10
+Grandes: 22 instâncias,Ins69,5427,Guloso + ILS,20584295,20585938,10
+Grandes: 22 instâncias,Ins73,16047,Neural,19098365,19101391,10
+Grandes: 22 instâncias,Ins73,16047,Neural + ILS,19088935,19089900,10
+Grandes: 22 instâncias,Ins73,16047,Guloso + ILS,19089170,19090414,10
+Grandes: 22 instâncias,Ins74,16629,Neural,19243855,19247535,6
+Grandes: 22 instâncias,Ins74,16629,Neural + ILS,19236385,19239166,10
+Grandes: 22 instâncias,Ins74,16629,Guloso + ILS,19236475,19238476,10
+Grandes: 22 instâncias,Ins75,19854,Neural,18997335,19001474,10
+Grandes: 22 instâncias,Ins75,19854,Neural + ILS,18990245,18994620,10
+Grandes: 22 instâncias,Ins75,19854,Guloso + ILS,18994980,18996327,10
+Grandes: 22 instâncias,Ins77,8609,Neural,20239865,20241094,10
+Grandes: 22 instâncias,Ins77,8609,Neural + ILS,20227380,20233333,10
+Grandes: 22 instâncias,Ins77,8609,Guloso + ILS,20227325,20233814,10
+Grandes: 22 instâncias,Ins78,19904,Neural,19068825,19070686,10
+Grandes: 22 instâncias,Ins78,19904,Neural + ILS,19059290,19065601,10
+Grandes: 22 instâncias,Ins78,19904,Guloso + ILS,19060875,19063729,10
+Grandes: 22 instâncias,Ins79,13775,Neural,20127525,20877919,6
+Grandes: 22 instâncias,Ins79,13775,Neural + ILS,20114555,20116959,10
+Grandes: 22 instâncias,Ins79,13775,Guloso + ILS,20115050,20117564,10
+Grandes: 22 instâncias,Ins80,12874,Neural,20175520,20177684,10
+Grandes: 22 instâncias,Ins80,12874,Neural + ILS,20170335,20171249,10
+Grandes: 22 instâncias,Ins80,12874,Guloso + ILS,20170695,20171299,10
+Grandes: 22 instâncias,Ins81,17097,Neural,19284795,19286562,9
+Grandes: 22 instâncias,Ins81,17097,Neural + ILS,19276050,19279302,10
+Grandes: 22 instâncias,Ins81,17097,Guloso + ILS,19276430,19279518,10
+Grandes: 22 instâncias,Ins83,22151,Neural,20019430,20023296,6
+Grandes: 22 instâncias,Ins83,22151,Neural + ILS,20010125,20014076,10
+Grandes: 22 instâncias,Ins83,22151,Guloso + ILS,20009320,20013128,10
+Grandes: 22 instâncias,Ins84,18518,Neural,20310030,20312411,10
+Grandes: 22 instâncias,Ins84,18518,Neural + ILS,20302025,20305288,10
+Grandes: 22 instâncias,Ins84,18518,Guloso + ILS,20301250,20305472,10
+Grandes: 22 instâncias,Ins87,30262,Neural,19276590,19276590,1
+Grandes: 22 instâncias,Ins87,30262,Neural + ILS,19266665,19283042,10
+Grandes: 22 instâncias,Ins87,30262,Guloso + ILS,19271105,19272649,9
+Grandes: 22 instâncias,Ins89,31365,Neural,19374295,19379432,10
+Grandes: 22 instâncias,Ins89,31365,Neural + ILS,19362180,19371370,10
+Grandes: 22 instâncias,Ins89,31365,Guloso + ILS,19362655,19367471,10
+Grandes: 22 instâncias,Ins90,13837,Neural,19246670,19249534,8
+Grandes: 22 instâncias,Ins90,13837,Neural + ILS,19239045,19243955,10
+Grandes: 22 instâncias,Ins90,13837,Guloso + ILS,19237915,19241476,10
+Muito grandes: 14 instâncias,Ins92,4537,Neural,31126226,31223030,10
+Muito grandes: 14 instâncias,Ins92,4537,Neural + ILS,30918660,30997098,10
+Muito grandes: 14 instâncias,Ins92,4537,Guloso + ILS,30922154,30947045,9
+Muito grandes: 14 instâncias,Ins94,9374,Neural,29079934,29178269,10
+Muito grandes: 14 instâncias,Ins94,9374,Neural + ILS,28815198,29133562,10
+Muito grandes: 14 instâncias,Ins94,9374,Guloso + ILS,28813524,28851882,7
+Muito grandes: 14 instâncias,Ins95,11282,Neural,28031115,28106249,6
+Muito grandes: 14 instâncias,Ins95,11282,Neural + ILS,28026436,28118303,9
+Muito grandes: 14 instâncias,Ins95,11282,Guloso + ILS,27995551,27995551,1
+Muito grandes: 14 instâncias,Ins97,4589,Neural,31031584,31081652,10
+Muito grandes: 14 instâncias,Ins97,4589,Neural + ILS,30822263,30854039,10
+Muito grandes: 14 instâncias,Ins97,4589,Guloso + ILS,30820319,30823471,10
+Muito grandes: 14 instâncias,Ins99,10533,Neural,28960819,29007394,6
+Muito grandes: 14 instâncias,Ins99,10533,Neural + ILS,28960819,29024705,7
+Muito grandes: 14 instâncias,Ins99,10533,Guloso + ILS,28670137,28671714,2
+Muito grandes: 14 instâncias,Ins100,5787,Neural,29948866,30033051,10
+Muito grandes: 14 instâncias,Ins100,5787,Neural + ILS,29661850,29686337,10
+Muito grandes: 14 instâncias,Ins100,5787,Guloso + ILS,29667216,29685257,10
+Muito grandes: 14 instâncias,Ins101,8909,Neural,30469001,30537726,10
+Muito grandes: 14 instâncias,Ins101,8909,Neural + ILS,30145422,30482916,10
+Muito grandes: 14 instâncias,Ins101,8909,Guloso + ILS,30194069,30227914,2
+Muito grandes: 14 instâncias,Ins102,19097,Neural,28296151,28380856,8
+Muito grandes: 14 instâncias,Ins102,19097,Neural + ILS,27915628,28232045,9
+Muito grandes: 14 instâncias,Ins102,19097,Guloso + ILS,27912265,27913554,2
+Muito grandes: 14 instâncias,Ins104,15306,Neural,29660417,29668074,2
+Muito grandes: 14 instâncias,Ins104,15306,Neural + ILS,29176272,29369064,10
+Muito grandes: 14 instâncias,Ins104,15306,Guloso + ILS,29169698,29179885,8
+Muito grandes: 14 instâncias,Ins105,10977,Neural,30143128,30232784,8
+Muito grandes: 14 instâncias,Ins105,10977,Neural + ILS,29852759,29886829,10
+Muito grandes: 14 instâncias,Ins105,10977,Guloso + ILS,29853581,29859527,8
+Muito grandes: 14 instâncias,Ins106,13909,Neural,29137485,29255386,8
+Muito grandes: 14 instâncias,Ins106,13909,Neural + ILS,29135159,29271045,10
+Muito grandes: 14 instâncias,Ins106,13909,Guloso + ILS,28964724,29174840,7
+Muito grandes: 14 instâncias,Ins109,17275,Neural,28457522,28554674,10
+Muito grandes: 14 instâncias,Ins109,17275,Neural + ILS,28457119,28546961,10
+Muito grandes: 14 instâncias,Ins109,17275,Guloso + ILS,28297530,28317577,2
+Muito grandes: 14 instâncias,Ins111,20390,Neural,29391887,29475942,10
+Muito grandes: 14 instâncias,Ins111,20390,Neural + ILS,29391887,29473221,10
+Muito grandes: 14 instâncias,Ins111,20390,Guloso + ILS,29087126,29107348,3
+Muito grandes: 14 instâncias,Ins118,26229,Neural,30107568,30207892,8
+Muito grandes: 14 instâncias,Ins118,26229,Neural + ILS,30095572,30199817,8
+Muito grandes: 14 instâncias,Ins118,26229,Guloso + ILS,29838126,29856565,3
+Pequenas: 21 instâncias,Ins1,30041,GRASP + ILS,1864225,1864225,10
+Pequenas: 21 instâncias,Ins1,30041,Aleatório + ILS,1864225,1864225,10
+Pequenas: 21 instâncias,Ins1,30041,TSMN,1876650,1906449,8
+Pequenas: 21 instâncias,Ins2,8717,GRASP + ILS,2016370,2016370,10
+Pequenas: 21 instâncias,Ins2,8717,Aleatório + ILS,2016370,2016370,10
+Pequenas: 21 instâncias,Ins2,8717,TSMN,2021370,2031302,10
+Pequenas: 21 instâncias,Ins3,3793,GRASP + ILS,2075055,2075055,10
+Pequenas: 21 instâncias,Ins3,3793,Aleatório + ILS,2075055,2075055,10
+Pequenas: 21 instâncias,Ins3,3793,TSMN,2090490,2091942,10
+Pequenas: 21 instâncias,Ins5,29699,GRASP + ILS,2117085,2117085,10
+Pequenas: 21 instâncias,Ins5,29699,Aleatório + ILS,2117085,2117085,10
+Pequenas: 21 instâncias,Ins5,29699,TSMN,2137540,2140458,10
+Pequenas: 21 instâncias,Ins6,9603,GRASP + ILS,2165910,2165910,10
+Pequenas: 21 instâncias,Ins6,9603,Aleatório + ILS,2165910,2165910,10
+Pequenas: 21 instâncias,Ins6,9603,TSMN,2184855,2186063,10
+Pequenas: 21 instâncias,Ins7,2571,GRASP + ILS,2246100,2246100,10
+Pequenas: 21 instâncias,Ins7,2571,Aleatório + ILS,2246100,2246100,10
+Pequenas: 21 instâncias,Ins7,2571,TSMN,2256700,2256700,10
+Pequenas: 21 instâncias,Ins8,13531,GRASP + ILS,2035595,2035595,10
+Pequenas: 21 instâncias,Ins8,13531,Aleatório + ILS,2035595,2035595,10
+Pequenas: 21 instâncias,Ins8,13531,TSMN,2038525,2039954,10
+Pequenas: 21 instâncias,Ins9,23400,GRASP + ILS,2179445,2179445,10
+Pequenas: 21 instâncias,Ins9,23400,Aleatório + ILS,2179445,2179445,10
+Pequenas: 21 instâncias,Ins9,23400,TSMN,2187050,2187050,1
+Pequenas: 21 instâncias,Ins10,16190,GRASP + ILS,1826595,1826595,10
+Pequenas: 21 instâncias,Ins10,16190,Aleatório + ILS,1826595,1826595,10
+Pequenas: 21 instâncias,Ins10,16190,TSMN,1842425,1842442,6
+Pequenas: 21 instâncias,Ins13,49122,GRASP + ILS,1655950,1655950,10
+Pequenas: 21 instâncias,Ins13,49122,Aleatório + ILS,1655950,1655950,10
+Pequenas: 21 instâncias,Ins13,49122,TSMN,1661880,1662115,10
+Pequenas: 21 instâncias,Ins15,10273,GRASP + ILS,1885865,1885865,10
+Pequenas: 21 instâncias,Ins15,10273,Aleatório + ILS,1885865,1885865,10
+Pequenas: 21 instâncias,Ins15,10273,TSMN,1911330,1912017,10
+Pequenas: 21 instâncias,Ins16,41728,GRASP + ILS,1801920,1801920,10
+Pequenas: 21 instâncias,Ins16,41728,Aleatório + ILS,1801920,1801920,10
+Pequenas: 21 instâncias,Ins16,41728,TSMN,1812700,1812700,3
+Pequenas: 21 instâncias,Ins17,0,GRASP + ILS,2538900,2538900,10
+Pequenas: 21 instâncias,Ins17,0,Aleatório + ILS,2538900,2538900,10
+Pequenas: 21 instâncias,Ins17,0,TSMN,2544830,2545446,10
+Pequenas: 21 instâncias,Ins18,26776,GRASP + ILS,1988935,1988935,10
+Pequenas: 21 instâncias,Ins18,26776,Aleatório + ILS,1988935,1988935,10
+Pequenas: 21 instâncias,Ins18,26776,TSMN,2002230,2002230,1
+Pequenas: 21 instâncias,Ins19,54636,GRASP + ILS,1756960,1756960,10
+Pequenas: 21 instâncias,Ins19,54636,Aleatório + ILS,1756960,1756960,10
+Pequenas: 21 instâncias,Ins19,54636,TSMN,1760185,1764676,10
+Pequenas: 21 instâncias,Ins20,44366,GRASP + ILS,1875925,1875925,10
+Pequenas: 21 instâncias,Ins20,44366,Aleatório + ILS,1875925,1875925,10
+Pequenas: 21 instâncias,Ins20,44366,TSMN,1878340,1886009,10
+Pequenas: 21 instâncias,Ins21,66116,GRASP + ILS,1772415,1772415,10
+Pequenas: 21 instâncias,Ins21,66116,Aleatório + ILS,1772415,1772415,10
+Pequenas: 21 instâncias,Ins21,66116,TSMN,1806200,1808295,10
+Pequenas: 21 instâncias,Ins22,58005,GRASP + ILS,2025430,2025430,10
+Pequenas: 21 instâncias,Ins22,58005,Aleatório + ILS,2025430,2025430,10
+Pequenas: 21 instâncias,Ins22,58005,TSMN,2056600,2056600,2
+Pequenas: 21 instâncias,Ins24,79488,GRASP + ILS,1622950,1622950,10
+Pequenas: 21 instâncias,Ins24,79488,Aleatório + ILS,1622950,1622950,10
+Pequenas: 21 instâncias,Ins24,79488,TSMN,1651110,1678996,10
+Pequenas: 21 instâncias,Ins25,107389,GRASP + ILS,1820005,1820005,10
+Pequenas: 21 instâncias,Ins25,107389,Aleatório + ILS,1820005,1820005,10
+Pequenas: 21 instâncias,Ins25,107389,TSMN,1832515,1842133,10
+Pequenas: 21 instâncias,Ins26,43318,GRASP + ILS,2057060,2057060,10
+Pequenas: 21 instâncias,Ins26,43318,Aleatório + ILS,2057060,2057060,10
+Pequenas: 21 instâncias,Ins26,43318,TSMN,2084495,2084495,1
+Médias: 24 instâncias,Ins31,18341,GRASP + ILS,9073415,9073622,10
+Médias: 24 instâncias,Ins31,18341,Aleatório + ILS,9073415,9073644,10
+Médias: 24 instâncias,Ins31,18341,TSMN,9095955,9127364,8
+Médias: 24 instâncias,Ins33,6098,GRASP + ILS,10427785,10428390,10
+Médias: 24 instâncias,Ins33,6098,Aleatório + ILS,10427860,10428634,10
+Médias: 24 instâncias,Ins33,6098,TSMN,10454390,10465175,3
+Médias: 24 instâncias,Ins34,7433,GRASP + ILS,10621220,10624843,10
+Médias: 24 instâncias,Ins34,7433,Aleatório + ILS,10621765,10624440,10
+Médias: 24 instâncias,Ins34,7433,TSMN,10637515,10662869,9
+Médias: 24 instâncias,Ins35,15327,GRASP + ILS,10241105,10241403,10
+Médias: 24 instâncias,Ins35,15327,Aleatório + ILS,10239885,10241269,10
+Médias: 24 instâncias,Ins35,15327,TSMN,10259425,10298332,10
+Médias: 24 instâncias,Ins37,15550,GRASP + ILS,9192010,9192204,10
+Médias: 24 instâncias,Ins37,15550,Aleatório + ILS,9192030,9192175,10
+Médias: 24 instâncias,Ins37,15550,TSMN,9288820,9290112,2
+Médias: 24 instâncias,Ins38,23551,GRASP + ILS,9577290,9577914,10
+Médias: 24 instâncias,Ins38,23551,Aleatório + ILS,9577310,9578182,10
+Médias: 24 instâncias,Ins38,23551,TSMN,9686615,9691195,3
+Médias: 24 instâncias,Ins39,15057,GRASP + ILS,9595865,9596770,10
+Médias: 24 instâncias,Ins39,15057,Aleatório + ILS,9595810,9596618,10
+Médias: 24 instâncias,Ins39,15057,TSMN,9631845,9631845,1
+Médias: 24 instâncias,Ins40,12432,GRASP + ILS,9963375,9963511,10
+Médias: 24 instâncias,Ins40,12432,Aleatório + ILS,9962905,9963516,10
+Médias: 24 instâncias,Ins40,12432,TSMN,9988645,10002985,9
+Médias: 24 instâncias,Ins42,12759,GRASP + ILS,10214325,10216298,10
+Médias: 24 instâncias,Ins42,12759,Aleatório + ILS,10213800,10216002,10
+Médias: 24 instâncias,Ins42,12759,TSMN,10266240,10266240,1
+Médias: 24 instâncias,Ins43,11198,GRASP + ILS,10607280,10608320,10
+Médias: 24 instâncias,Ins43,11198,Aleatório + ILS,10607680,10608328,10
+Médias: 24 instâncias,Ins43,11198,TSMN,10643585,10682702,5
+Médias: 24 instâncias,Ins44,23568,GRASP + ILS,9471415,9473771,10
+Médias: 24 instâncias,Ins44,23568,Aleatório + ILS,9470480,9473416,10
+Médias: 24 instâncias,Ins44,23568,TSMN,9502140,9529527,6
+Médias: 24 instâncias,Ins45,16243,GRASP + ILS,10310620,10311963,10
+Médias: 24 instâncias,Ins45,16243,Aleatório + ILS,10310715,10313247,10
+Médias: 24 instâncias,Ins45,16243,TSMN,10391810,10394772,4
+Médias: 24 instâncias,Ins46,17718,GRASP + ILS,9408190,9408620,10
+Médias: 24 instâncias,Ins46,17718,Aleatório + ILS,9408350,9408536,10
+Médias: 24 instâncias,Ins46,17718,TSMN,9430850,9444177,7
+Médias: 24 instâncias,Ins47,6892,GRASP + ILS,10187055,10187354,10
+Médias: 24 instâncias,Ins47,6892,Aleatório + ILS,10187110,10187376,10
+Médias: 24 instâncias,Ins47,6892,TSMN,10217895,10255866,7
+Médias: 24 instâncias,Ins48,16870,GRASP + ILS,10222890,10223342,10
+Médias: 24 instâncias,Ins48,16870,Aleatório + ILS,10222950,10223419,10
+Médias: 24 instâncias,Ins48,16870,TSMN,10262080,10274529,8
+Médias: 24 instâncias,Ins49,18129,GRASP + ILS,9498550,9499332,10
+Médias: 24 instâncias,Ins49,18129,Aleatório + ILS,9498210,9498948,10
+Médias: 24 instâncias,Ins49,18129,TSMN,9512520,9550260,5
+Médias: 24 instâncias,Ins50,2426,GRASP + ILS,11282920,11284546,10
+Médias: 24 instâncias,Ins50,2426,Aleatório + ILS,11283285,11284112,10
+Médias: 24 instâncias,Ins50,2426,TSMN,11303645,11323871,6
+Médias: 24 instâncias,Ins51,25682,GRASP + ILS,9361870,9364550,10
+Médias: 24 instâncias,Ins51,25682,Aleatório + ILS,9362445,9364407,10
+Médias: 24 instâncias,Ins51,25682,TSMN,9397875,9397875,1
+Médias: 24 instâncias,Ins52,18125,GRASP + ILS,9832960,9834336,10
+Médias: 24 instâncias,Ins52,18125,Aleatório + ILS,9832800,9834156,10
+Médias: 24 instâncias,Ins52,18125,TSMN,9850645,9886547,8
+Médias: 24 instâncias,Ins53,9756,GRASP + ILS,10476375,10476578,10
+Médias: 24 instâncias,Ins53,9756,Aleatório + ILS,10476285,10476645,10
+Médias: 24 instâncias,Ins53,9756,TSMN,10501000,10521900,7
+Médias: 24 instâncias,Ins55,38893,GRASP + ILS,9077060,9078210,10
+Médias: 24 instâncias,Ins55,38893,Aleatório + ILS,9077625,9078420,10
+Médias: 24 instâncias,Ins55,38893,TSMN,9103185,9119410,4
+Médias: 24 instâncias,Ins56,20732,GRASP + ILS,10455055,10455508,10
+Médias: 24 instâncias,Ins56,20732,Aleatório + ILS,10454940,10455444,10
+Médias: 24 instâncias,Ins56,20732,TSMN,10495390,10511244,5
+Médias: 24 instâncias,Ins58,30741,GRASP + ILS,9576865,9577342,10
+Médias: 24 instâncias,Ins58,30741,Aleatório + ILS,9576125,9577384,10
+Médias: 24 instâncias,Ins58,30741,TSMN,9612185,9623624,4
+Médias: 24 instâncias,Ins60,25373,GRASP + ILS,9900220,9901783,10
+Médias: 24 instâncias,Ins60,25373,Aleatório + ILS,9899845,9901781,10
+Médias: 24 instâncias,Ins60,25373,TSMN,9925735,9952195,5
+Grandes: 22 instâncias,Ins61,10174,GRASP + ILS,18625840,18626736,10
+Grandes: 22 instâncias,Ins61,10174,Aleatório + ILS,18626220,18627190,10
+Grandes: 22 instâncias,Ins61,10174,TSMN,18662185,18676778,2
+Grandes: 22 instâncias,Ins62,2327,GRASP + ILS,20742845,20745342,10
+Grandes: 22 instâncias,Ins62,2327,Aleatório + ILS,20743860,20745550,10
+Grandes: 22 instâncias,Ins62,2327,TSMN,20764980,20803082,8
+Grandes: 22 instâncias,Ins63,10963,GRASP + ILS,19769370,19770295,10
+Grandes: 22 instâncias,Ins63,10963,Aleatório + ILS,19769535,19770516,10
+Grandes: 22 instâncias,Ins63,10963,TSMN,19831290,19831290,1
+Grandes: 22 instâncias,Ins64,16487,GRASP + ILS,18784120,18785152,10
+Grandes: 22 instâncias,Ins64,16487,Aleatório + ILS,18784405,18785182,10
+Grandes: 22 instâncias,Ins64,16487,TSMN,18814745,18829791,6
+Grandes: 22 instâncias,Ins65,3075,GRASP + ILS,19743690,19745314,10
+Grandes: 22 instâncias,Ins65,3075,Aleatório + ILS,19742585,19744674,10
+Grandes: 22 instâncias,Ins65,3075,TSMN,19764670,19786311,7
+Grandes: 22 instâncias,Ins66,7383,GRASP + ILS,19481030,19481863,10
+Grandes: 22 instâncias,Ins66,7383,Aleatório + ILS,19479065,19480874,10
+Grandes: 22 instâncias,Ins66,7383,TSMN,19508115,19523132,4
+Grandes: 22 instâncias,Ins67,10548,GRASP + ILS,19663060,19666070,10
+Grandes: 22 instâncias,Ins67,10548,Aleatório + ILS,19660665,19666048,10
+Grandes: 22 instâncias,Ins67,10548,TSMN,19691075,19705058,2
+Grandes: 22 instâncias,Ins68,11464,GRASP + ILS,19479010,19479900,10
+Grandes: 22 instâncias,Ins68,11464,Aleatório + ILS,19479425,19480623,10
+Grandes: 22 instâncias,Ins68,11464,TSMN,19513010,19535245,5
+Grandes: 22 instâncias,Ins69,5427,GRASP + ILS,20581205,20585805,10
+Grandes: 22 instâncias,Ins69,5427,Aleatório + ILS,20584660,20586739,10
+Grandes: 22 instâncias,Ins69,5427,TSMN,20612410,20633549,9
+Grandes: 22 instâncias,Ins73,16047,GRASP + ILS,19089100,19090360,10
+Grandes: 22 instâncias,Ins73,16047,Aleatório + ILS,19089135,19090534,10
+Grandes: 22 instâncias,Ins73,16047,TSMN,19116715,19148463,6
+Grandes: 22 instâncias,Ins74,16629,GRASP + ILS,19236430,19238842,10
+Grandes: 22 instâncias,Ins74,16629,Aleatório + ILS,19236180,19237859,10
+Grandes: 22 instâncias,Ins74,16629,TSMN,19268455,19268455,1
+Grandes: 22 instâncias,Ins75,19854,GRASP + ILS,18991955,18994952,10
+Grandes: 22 instâncias,Ins75,19854,Aleatório + ILS,18992400,18995894,10
+Grandes: 22 instâncias,Ins75,19854,TSMN,19004525,19024913,3
+Grandes: 22 instâncias,Ins77,8609,GRASP + ILS,20231205,20234218,10
+Grandes: 22 instâncias,Ins77,8609,Aleatório + ILS,20229010,20233341,10
+Grandes: 22 instâncias,Ins77,8609,TSMN,20263890,20286402,9
+Grandes: 22 instâncias,Ins78,19904,GRASP + ILS,19060450,19063605,10
+Grandes: 22 instâncias,Ins78,19904,Aleatório + ILS,19058985,19063126,10
+Grandes: 22 instâncias,Ins78,19904,TSMN,19086285,19100602,2
+Grandes: 22 instâncias,Ins79,13775,GRASP + ILS,20115920,20117903,10
+Grandes: 22 instâncias,Ins79,13775,Aleatório + ILS,20115255,20116580,10
+Grandes: 22 instâncias,Ins79,13775,TSMN,20177390,20177390,1
+Grandes: 22 instâncias,Ins80,12874,GRASP + ILS,20170610,20171227,10
+Grandes: 22 instâncias,Ins80,12874,Aleatório + ILS,20170685,20171490,10
+Grandes: 22 instâncias,Ins80,12874,TSMN,20201830,20205234,4
+Grandes: 22 instâncias,Ins81,17097,GRASP + ILS,19275960,19277860,10
+Grandes: 22 instâncias,Ins81,17097,Aleatório + ILS,19276780,19279792,10
+Grandes: 22 instâncias,Ins81,17097,TSMN,19332985,19378165,2
+Grandes: 22 instâncias,Ins83,22151,GRASP + ILS,20009535,20013300,10
+Grandes: 22 instâncias,Ins83,22151,Aleatório + ILS,20009895,20014956,10
+Grandes: 22 instâncias,Ins83,22151,TSMN,20048750,20048750,1
+Grandes: 22 instâncias,Ins84,18518,GRASP + ILS,20302770,20305216,10
+Grandes: 22 instâncias,Ins84,18518,Aleatório + ILS,20303280,20306326,10
+Grandes: 22 instâncias,Ins84,18518,TSMN,20324820,20353012,9
+Grandes: 22 instâncias,Ins87,30262,GRASP + ILS,19270625,19291464,7
+Grandes: 22 instâncias,Ins87,30262,Aleatório + ILS,19263240,19287793,7
+Grandes: 22 instâncias,Ins87,30262,TSMN,19307275,19313245,2
+Grandes: 22 instâncias,Ins89,31365,GRASP + ILS,19362170,19369684,10
+Grandes: 22 instâncias,Ins89,31365,Aleatório + ILS,19362835,19370150,10
+Grandes: 22 instâncias,Ins89,31365,TSMN,19425010,19425010,1
+Grandes: 22 instâncias,Ins90,13837,GRASP + ILS,19236830,19240432,10
+Grandes: 22 instâncias,Ins90,13837,Aleatório + ILS,19239385,19241706,10
+Grandes: 22 instâncias,Ins90,13837,TSMN,19280575,19280575,1
+Muito grandes: 14 instâncias,Ins92,4537,GRASP + ILS,30918300,30943591,8
+Muito grandes: 14 instâncias,Ins92,4537,Aleatório + ILS,30921433,30924612,7
+Muito grandes: 14 instâncias,Ins92,4537,TSMN,30960688,30960688,1
+Muito grandes: 14 instâncias,Ins94,9374,GRASP + ILS,28811903,28833591,7
+Muito grandes: 14 instâncias,Ins94,9374,Aleatório + ILS,28813192,28866846,4
+Muito grandes: 14 instâncias,Ins94,9374,TSMN,28847319,28877852,2
+Muito grandes: 14 instâncias,Ins95,11282,GRASP + ILS,27927341,27927341,1
+Muito grandes: 14 instâncias,Ins95,11282,Aleatório + ILS,27676102,27748390,3
+Muito grandes: 14 instâncias,Ins95,11282,TSMN,27643660,27671580,2
+Muito grandes: 14 instâncias,Ins97,4589,GRASP + ILS,30819806,30823656,10
+Muito grandes: 14 instâncias,Ins97,4589,Aleatório + ILS,30823069,30824823,10
+Muito grandes: 14 instâncias,Ins97,4589,TSMN,30852133,30852133,1
+Muito grandes: 14 instâncias,Ins99,10533,GRASP + ILS,28669059,28943140,2
+Muito grandes: 14 instâncias,Ins99,10533,Aleatório + ILS,28667265,28667265,1
+Muito grandes: 14 instâncias,Ins99,10533,TSMN,28722856,28763001,3
+Muito grandes: 14 instâncias,Ins100,5787,GRASP + ILS,29668522,29698669,10
+Muito grandes: 14 instâncias,Ins100,5787,Aleatório + ILS,29663951,29682124,10
+Muito grandes: 14 instâncias,Ins100,5787,TSMN,29799698,29812866,5
+Muito grandes: 14 instâncias,Ins101,8909,GRASP + ILS,30145969,30189824,7
+Muito grandes: 14 instâncias,Ins101,8909,Aleatório + ILS,30144477,30191392,7
+Muito grandes: 14 instâncias,Ins101,8909,TSMN,30188033,30206325,2
+Muito grandes: 14 instâncias,Ins102,19097,GRASP + ILS,28246145,28246145,1
+Muito grandes: 14 instâncias,Ins102,19097,Aleatório + ILS,27932452,27950332,2
+Muito grandes: 14 instâncias,Ins102,19097,TSMN,27939456,27971865,3
+Muito grandes: 14 instâncias,Ins104,15306,GRASP + ILS,29173583,29209122,10
+Muito grandes: 14 instâncias,Ins104,15306,Aleatório + ILS,29171953,29185082,7
+Muito grandes: 14 instâncias,Ins104,15306,TSMN,29223079,29226272,2
+Muito grandes: 14 instâncias,Ins105,10977,GRASP + ILS,29854425,29861994,10
+Muito grandes: 14 instâncias,Ins105,10977,Aleatório + ILS,29853992,29860178,9
+Muito grandes: 14 instâncias,Ins105,10977,TSMN,29893178,29893178,1
+Muito grandes: 14 instâncias,Ins106,13909,GRASP + ILS,28963058,29159090,6
+Muito grandes: 14 instâncias,Ins106,13909,Aleatório + ILS,28958199,29015827,5
+Muito grandes: 14 instâncias,Ins106,13909,TSMN,28874971,28996500,4
+Muito grandes: 14 instâncias,Ins109,17275,GRASP + ILS,28206163,28206163,1
+Muito grandes: 14 instâncias,Ins109,17275,Aleatório + ILS,28207238,28298595,3
+Muito grandes: 14 instâncias,Ins109,17275,TSMN,28229351,28280526,6
+Muito grandes: 14 instâncias,Ins111,20390,GRASP + ILS,29090332,29136553,5
+Muito grandes: 14 instâncias,Ins111,20390,Aleatório + ILS,29094169,29115924,3
+Muito grandes: 14 instâncias,Ins111,20390,TSMN,29138174,29138174,1
+Muito grandes: 14 instâncias,Ins118,26229,GRASP + ILS,29848126,29863392,4
+Muito grandes: 14 instâncias,Ins118,26229,Aleatório + ILS,29841258,29887090,3
+Muito grandes: 14 instâncias,Ins118,26229,TSMN,29899155,29899155,1
